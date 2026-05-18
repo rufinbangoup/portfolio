@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Bangoup Rufin | Luxury Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <style>
+
+    *{
+      scroll-behavior: smooth;
+    }
+
+    body{
+      font-family: 'Poppins', sans-serif;
+      background: #050505;
+      overflow-x: hidden;
+    }
+
+    .glass{
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.45);
+    }
+
+    .silver-text{
+      background: linear-gradient(
+        to right,
+        #7d7d7d,
+        #ffffff,
+        #bdbdbd,
+        #f2f2f2
+      );
+
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .silver-btn{
+      background: linear-gradient(
+        to right,
+        #bcbcbc,
+        #ffffff,
+        #a8a8a8
+      );
+    }
+
+    .card-hover{
+      transition: 0.5s;
+    }
+
+    .card-hover:hover{
+      transform: translateY(-10px);
+    }
+
+    .hero-bg{
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: 0.15;
+    }
+
+  </style>
+
+</head>
+
+<!-- BACK TO TOP -->
+
+<button id="topBtn"
+class="fixed bottom-8 right-8 silver-btn text-black w-14 h-14 rounded-full hidden">
+
+↑
+<script>
+
+    window.addEventListener("load", () => {
+
+  document.getElementById("loader").style.display = "none";
+
+});
+
+  const topBtn = document.getElementById("topBtn");
+
+  window.onscroll = () => {
+
+    if(window.scrollY > 300){
+      topBtn.style.display = "block";
+    }else{
+      topBtn.style.display = "none";
+    }
+
+  }
+
+  topBtn.onclick = () => {
+    window.scrollTo({
+      top:0,
+      behavior:"smooth"
+    })
+  }
+
+</script>
+
+</button>
+
+<!-- LOADER -->
+
+<div id="loader"
+class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
+
+  <div class="w-20 h-20 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
+
+</div>
+
+<body class="text-white">
+
+  <!-- NAVBAR -->
+
+  <nav class="fixed top-0 w-full z-50 glass">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-5">
+
+      <h1 class="text-3xl font-bold silver-text">
+        welcome to my portfolio
+      </h1>
+
+      <ul class="hidden md:flex gap-10 text-gray-300">
+
+        <li>
+          <a href="CV.pdf/bangoup rufin.jpg" class="hover:text-white transition">
+            Accueil
+          </a>
+        </li>
+
+        <li>
+          <a href="#about" class="hover:text-white transition">
+            À propos
+          </a>
+        </li>
+
+        <li>
+          <a href="#leadership" class="hover:text-white transition">
+            Leadership
+          </a>
+        </li>
+
+        <li>
+          <a href="#projects" class="hover:text-white transition">
+            Projets
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact" class="hover:text-white transition">
+            Contact
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="min-h-screen flex items-center justify-center text-center px-8 relative overflow-hidden">
+
+    <div class="hero-bg bg-white top-0 left-0"></div>
+
+    <div class="hero-bg bg-gray-400 bottom-0 right-0"></div>
+
+    <div class="relative z-10">
+
+      <div class="glass p-3 rounded-full w-fit mx-auto mb-10">
+
+        <img
+          src="CV.pdf/en gang.jpg"
+          class="w-44 h-44 rounded-full object-cover border-4 border-gray-300"
+        />
+
+      </div>
+
+      <h1 class="text-6xl md:text-8xl font-extrabold mb-8 silver-text leading-tight">
+
+        Bangoup Rufin
+
+      </h1>
+
+      <p class="text-gray-300 text-xl md:text-2xl max-w-4xl mx-auto leading-10">
+
+        Développeur Web • Entrepreneur • Président des Étudiants de l’IAI Cameroun •
+        Leader étudiant • Créateur de projets innovants
+
+      </p>
+
+      <div class="mt-12 flex justify-center gap-6 flex-wrap">
+
+        <div class="flex justify-center gap-6 mt-10 flex-wrap">
+
+  <a href="https://wa.me/237XXXXXXXXX"
+    target="_blank"
+    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+
+    <i class="fab fa-whatsapp"></i>
+
+  </a>
+
+  <a href="mailto:tonemail@gmail.com"
+    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+
+    <i class="fas fa-envelope"></i>
+
+  </a>
+
+  <a href="https://facebook.com/tonprofil"
+    target="_blank"
+    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+
+    <i class="fab fa-facebook-f"></i>
+
+  </a>
+
+  <a href="https://instagram.com/toncompte"
+    target="_blank"
+    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+
+    <i class="fab fa-instagram"></i>
+
+  </a>
+
+  <a href="https://linkedin.com/in/tonprofil"
+    target="_blank"
+    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+
+    <i class="fab fa-linkedin-in"></i>
+
+  </a>
+
+</div>
+</div>
+
+        <a href="#projects"
+          class="silver-btn text-black px-10 py-4 rounded-full font-bold hover:scale-105 transition">
+
+          Voir mes projets
+
+        </a>
+
+        <a href="#contact"
+          class="border border-gray-400 px-10 py-4 rounded-full hover:bg-white hover:text-black transition">
+
+          Me contacter
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="py-28 px-8">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+      <div class="glass rounded-[35px] p-12">
+
+        <h2 class="text-5xl font-bold silver-text mb-10">
+
+          À propos
+
+        </h2>
+
+        <p class="text-gray-300 text-lg leading-10">
+
+          Passionné par la technologie, le leadership et l’innovation digitale,
+          je développe des projets modernes tout en coordonnant des initiatives
+          étudiantes à l’IAI Cameroun.
+
+          Mon objectif est de construire des projets à fort impact capables de
+          créer des opportunités au Cameroun et à l’international.
+
+        </p>
+
+      </div>
+
+      <div class="glass rounded-[35px] p-12">
+
+        <h2 class="text-4xl font-bold mb-10">
+
+          Informations
+
+        </h2>
+
+        <div class="space-y-6 text-lg text-gray-300">
+
+          <p>
+            <span class="text-white font-semibold">
+              Nom :
+            </span>
+
+            Bangoup Rufin
+          </p>
+
+          <p>
+            <span class="text-white font-semibold">
+              Fonction :
+            </span>
+
+            Président des Étudiants de l’IAI Cameroun
+          </p>
+
+          <p>
+            <span class="text-white font-semibold">
+              Domaine :
+            </span>
+
+            Web • Innovation • Leadership
+          </p>
+
+          <p>
+            <span class="text-white font-semibold">
+              Pays :
+            </span>
+
+            Cameroun
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- LEADERSHIP -->
+
+  <section id="leadership" class="py-28 px-8 bg-[#0b0b0b]">
+
+    <div class="max-w-7xl mx-auto">
+
+      <h2 class="text-5xl font-bold text-center silver-text mb-20">
+
+        Leadership
+
+      </h2>
+
+      <div class="glass rounded-[40px] p-12">
+
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+
+          <div>
+
+            <img
+              src="CV.pdf/comite des etudiants.jpg"
+              class="rounded-[30px] object-cover h-full"
+            />
+
+          </div>
+
+          <div>
+
+            <h3 class="text-4xl font-bold mb-8 text-white">
+
+              Président des Étudiants de l’IAI Cameroun
+
+            </h3>
+
+            <p class="text-gray-300 text-lg leading-10">
+
+              En tant que président des étudiants, je coordonne des activités
+              académiques, culturelles et événementielles visant à renforcer
+              l’unité, le leadership et la représentation des étudiants.
+
+            </p>
+
+            <div class="grid grid-cols-2 gap-6 mt-12">
+
+              <div class="glass rounded-3xl p-6 text-center">
+
+                <h4 class="text-4xl font-bold silver-text">
+                  +3000
+                </h4>
+
+                <p class="text-gray-400 mt-2">
+                  Étudiants impactés
+                </p>
+
+              </div>
+
+              <div class="glass rounded-3xl p-6 text-center">
+
+                <h4 class="text-4xl font-bold silver-text">
+                  10+
+                </h4>
+
+                <p class="text-gray-400 mt-2">
+                  Événements organisés
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EVENTS -->
+
+  <section class="py-28 px-8">
+
+    <div class="max-w-7xl mx-auto">
+
+      <h2 class="text-5xl font-bold text-center silver-text mb-20">
+
+        Événements Organisés
+
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] p-10 card-hover">
+
+          <h3 class="text-3xl font-bold mb-6">
+
+            Coupe du Représentant Résident
+
+          </h3>
+
+          <p class="text-gray-400 leading-9">
+
+            Organisation d’une compétition sportive visant à renforcer
+            la cohésion et l’esprit d’équipe entre les étudiants.
+
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] p-10 card-hover">
+
+          <h3 class="text-3xl font-bold mb-6">
+
+            Journée de Vœux au Représentant Résident
+
+          </h3>
+
+          <p class="text-gray-400 leading-9">
+
+            Coordination d’une cérémonie officielle de présentation
+            des vœux et valorisation de la communauté estudiantine.
+
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] p-10 card-hover">
+
+          <h3 class="text-3xl font-bold mb-6">
+
+            Soirée de Parrainage
+
+          </h3>
+
+          <p class="text-gray-400 leading-9">
+
+            Activité d’intégration et d’accompagnement des nouveaux étudiants
+            au sein du campus.
+
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] p-10 card-hover">
+
+          <h3 class="text-3xl font-bold mb-6">
+
+            Élection Miss & Mister IAI
+
+          </h3>
+
+          <p class="text-gray-400 leading-9">
+
+            Événement de valorisation de l’élégance,
+            du leadership et des talents étudiants.
+
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] p-10 card-hover md:col-span-2">
+
+          <h3 class="text-3xl font-bold mb-6">
+
+            Journée Culturelle
+
+          </h3>
+
+          <p class="text-gray-400 leading-9">
+
+            Promotion de la diversité culturelle et du vivre-ensemble
+            à travers des activités artistiques, traditionnelles et éducatives.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects" class="py-28 px-8 bg-[#0b0b0b]">
+
+    <div class="max-w-7xl mx-auto">
+
+      <h2 class="text-5xl font-bold text-center silver-text mb-20">
+
+        Mes Projets
+
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] overflow-hidden card-hover">
+
+          <img
+            src="CV.pdf/journee cult RR.jpg"
+            class="w-full h-64 object-cover"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-3xl font-bold mb-4">
+
+              Portfolio Premium
+
+            </h3>
+
+            <p class="text-gray-400 leading-8">
+
+              Création d’un portfolio moderne responsive avec un design luxueux.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] overflow-hidden card-hover">
+
+          <img
+            src="CV.pdf/salutation RR.jpg"
+            class="w-full h-64 object-cover"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-3xl font-bold mb-4">
+
+              Startup Digitale
+
+            </h3>
+
+            <p class="text-gray-400 leading-8">
+
+              Développement de concepts innovants dans le digital et le business.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="glass rounded-[35px] overflow-hidden card-hover">
+
+          <img
+            src="CV.pdf/president.jpg"
+            class="w-full h-64 object-cover"
+          />
+
+          <div class="p-8">
+
+            <h3 class="text-3xl font-bold mb-4">
+
+              Leadership Étudiant
+
+            </h3>
+
+            <p class="text-gray-400 leading-8">
+
+              Coordination de projets et événements à impact au sein du campus.
+
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CV SECTION -->
+
+<section id="cv" class="py-28 px-8 bg-[#0d0d0d]">
+
+  <div class="max-w-7xl mx-auto">
+
+    <h2 class="text-5xl font-bold text-center silver-text mb-20">
+
+      Mon CV
+
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- EXPERIENCE -->
+
+      <div class="glass rounded-[35px] p-10 card-hover">
+
+        <h3 class="text-4xl font-bold mb-10 silver-text">
+
+          Expérience
+
+        </h3>
+
+        <div class="space-y-10">
+
+          <div>
+
+            <h4 class="text-2xl font-semibold text-white">
+
+              Président des Étudiants — IAI Cameroun
+
+            </h4>
+
+            <p class="text-gray-400 mt-3 leading-8">
+
+              Coordination des activités étudiantes, organisation
+              d’événements et représentation officielle des étudiants.
+
+            </p>
+
+          </div>
+
+          <div>
+
+            <h4 class="text-2xl font-semibold text-white">
+
+              Développeur Web
+
+            </h4>
+
+            <p class="text-gray-400 mt-3 leading-8">
+
+              Création de portfolios modernes, interfaces responsive
+              et projets digitaux innovants.
+
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- EDUCATION -->
+
+      <div class="glass rounded-[35px] p-10 card-hover">
+
+        <h3 class="text-4xl font-bold mb-10 silver-text">
+
+          Formation
+
+        </h3>
+
+        <div class="space-y-10">
+
+          <div>
+
+            <h4 class="text-2xl font-semibold text-white">
+
+              Électronique Analogique
+
+            </h4>
+
+            <p class="text-gray-400 mt-3 leading-8">
+
+              Étudiant niveau 3 spécialisé en électronique et technologies.
+
+            </p>
+
+          </div>
+
+          <div>
+
+            <h4 class="text-2xl font-semibold text-white">
+
+              Développement Web
+
+            </h4>
+
+            <p class="text-gray-400 mt-3 leading-8">
+
+              HTML • CSS • JavaScript • Tailwind CSS • UI Design
+
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SKILLS -->
+
+    <div class="glass rounded-[35px] p-12 mt-14" data-aos="fade-up">
+
+      <h3 class="text-4xl font-bold text-center silver-text mb-14">
+
+        Compétences
+
+      </h3>
+
+      <div class="grid md:grid-cols-4 gap-8 text-center" data-aos="fade-up">
+
+        <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+          <h4 class="text-2xl font-bold text-white">
+            Leadership
+          </h4>
+
+        </div>
+
+        <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+          <h4 class="text-2xl font-bold text-white">
+            Web Design
+          </h4>
+
+        </div>
+
+        <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+          <h4 class="text-2xl font-bold text-white">
+            Communication
+          </h4>
+
+        </div>
+
+        <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+          <h4 class="text-2xl font-bold text-white">
+            Gestion de projet
+          </h4>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- DOWNLOAD CV -->
+
+    <div class="text-center mt-14">
+
+     <a href="CV.pdf/cv bangoup.jpg" download
+  class="silver-btn text-black px-12 py-5 rounded-full font-bold text-lg hover:scale-105 transition">
+  
+  Télécharger mon CV
+
+</a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REALISATIONS -->
+
+<section class="py-28 px-8 bg-[#0b0b0b]">
+
+  <div class="max-w-7xl mx-auto">
+
+    <h2 class="text-5xl font-bold text-center silver-text mb-20">
+
+      Réalisations
+
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <div class="glass rounded-[35px] p-10 card-hover">
+
+        <h3 class="text-3xl font-bold mb-5">
+          Leadership étudiant
+        </h3>
+
+        <p class="text-gray-400 leading-9">
+          Coordination des activités et représentation des étudiants de l’IAI Cameroun.
+        </p>
+
+      </div>
+
+      <div class="glass rounded-[35px] p-10 card-hover">
+
+        <h3 class="text-3xl font-bold mb-5">
+          Organisation événementielle
+        </h3>
+
+        <p class="text-gray-400 leading-9">
+          Mise en place d’événements culturels, sportifs et académiques.
+        </p>
+
+      </div>
+
+      <div class="glass rounded-[35px] p-10 card-hover">
+
+        <h3 class="text-3xl font-bold mb-5">
+          Développement web
+        </h3>
+
+        <p class="text-gray-400 leading-9">
+          Création de portfolios modernes et projets digitaux innovants.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- GALERIE -->
+
+<section class="py-28 px-8">
+
+  <div class="max-w-7xl mx-auto">
+
+    <h2 class="text-5xl font-bold text-center silver-text mb-20">
+
+      Galerie
+
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <img src="images/moi.jpg"
+        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+
+      <img src="images/leadership.jpg"
+        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+
+      <img src="images/culturelle.jpg"
+        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+
+      <img src="images/missmister.jpg"
+        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+
+      <img src="images/evenement.jpg"
+        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+
+      <img src="images/sport.jpg"
+        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- CONTACT -->
+
+  <section id="contact" class="py-28 px-8">
+
+    <div class="max-w-5xl mx-auto glass rounded-[45px] p-14">
+
+      <h2 class="text-5xl font-bold text-center silver-text mb-16">
+
+        Contact
+
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <input
+          type="text"
+          placeholder="Votre nom"
+          class="bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none"
+        />
+
+        <input
+          type="email"
+          placeholder="Votre email"
+          class="bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none"
+        />
+
+      </div>
+
+      <textarea
+        placeholder="Votre message"
+        rows="6"
+        class="w-full mt-8 bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none"></textarea>
+
+      <button
+        class="silver-btn mt-8 text-black font-bold w-full py-5 rounded-2xl hover:scale-[1.02] transition">
+
+        Envoyer le message
+
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="py-8 border-t border-gray-800 text-center text-gray-500">
+
+    © 2026 Bangoup Rufin Halann. All rights reserved.
+
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration:1200,
+  });
+</script>
+
+</body>
+</html>
