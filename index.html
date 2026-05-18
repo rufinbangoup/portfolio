@@ -134,8 +134,8 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
     <div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-5">
 
-      <h1 class="text-3xl font-bold silver-text italic">
-        welcome 
+      <h1 class="text-1xl font-bold silver-text italic">
+        welcome  To my portfoolio
       </h1>
 
       <ul class="hidden md:flex gap-10 text-gray-300">
@@ -950,6 +950,9 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 <script>
   AOS.init({
     duration:1200,
+    disable: function() {
+      return window.innerWidth < 768;
+    }
   });
 </script>
 
