@@ -83,9 +83,9 @@
 <!-- BACK TO TOP -->
 
 <button id="topBtn"
-class="fixed bottom-8 right-8 silver-btn text-black w-14 h-14 rounded-full hidden">
+class="fixed bottom-8 right-8 z-[9999] silver-btn text-black w-14 h-14 rounded-full hidden shadow-2xl">
 
-↑
+<i class="fas fa-arrow-up"></i>
 <script>
 
     window.addEventListener("load", () => {
@@ -394,7 +394,7 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
             <div class="grid grid-cols-2 gap-4 mt-12 h-30">
 
-              <div class="glass rounded-3xl p-4 text-center">
+              <div class="glass rounded-[35px] p-8 text-center">
 
                 <h4 class="text-4xl font-bold silver-text">
                   +3000
@@ -905,7 +905,7 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
       </h2>
 
-      <div class="grid md:grid-cols-2 gap-8">
+      <div class="grid grid-cols-1 md:grid-col-2 gap-8">
 
         <input
           type="text"
@@ -916,7 +916,7 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
         <input
           type="email"
           placeholder="Votre email"
-          class="bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none"
+          class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg"
         />
 
       </div>
@@ -924,7 +924,8 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
       <textarea
         placeholder="Votre message"
         rows="6"
-        class="w-full mt-8 bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none"></textarea>
+        class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+      </textarea>
 
       <button
         class="silver-btn mt-8 text-black font-bold w-full py-5 rounded-2xl hover:scale-[1.02] transition">
