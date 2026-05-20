@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://bangoup-rufin.netlify.app/sitemap.xml
