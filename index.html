@@ -3,142 +3,130 @@
 
 <head>
 
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description"
-content="Portfolio officiel de Bangoup Rufin, Président des Étudiants de l'IAI Cameroun">
+  <meta name="description" content="Portfolio officiel de Bangoup Rufin, Président des Étudiants de l'IAI Cameroun">
 
-<meta name="keywords"
-content="Bangoup Rufin, IAI Cameroun, portfolio">
+  <meta name="keywords" content="Bangoup Rufin, IAI Cameroun, portfolio">
 
-<meta name="author"
-content="Bangoup Rufin">
+  <meta name="author" content="Bangoup Rufin">
 
-<meta property="og:title"
-content="Bangoup Rufin | Portfolio">
+  <meta property="og:title" content="Bangoup Rufin | Portfolio">
 
-<meta property="og:description"
-content="Président des Étudiants de l'IAI Cameroun">
+  <meta property="og:description" content="Président des Étudiants de l'IAI Cameroun">
 
-<meta property="og:image"
-content="https://bangoup-rufin.netlify.app/asset/images/president.jpg">
+  <meta property="og:image" content="https://bangoup-rufin.netlify.app/asset/images/president.jpg">
 
-<meta property="og:url"
-content="https://bangoup-rufin.netlify.app">
+  <meta property="og:url" content="https://bangoup-rufin.netlify.app">
 
-<title>Bangoup Rufin | Portfolio</title>
+  <title>Bangoup Rufin | Portfolio</title>
 
-<!-- Tailwind -->
+  <!-- Tailwind -->
 
-<script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
 
-<!-- Google Font -->
+  <!--Icon-->
 
-<link rel="preconnect"
-href="https://fonts.googleapis.com">
+  <link rel="shortcut icon" href="/asset/icon.jpg" type="image/x-icon">
 
-<link
-href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-rel="stylesheet">
+  <!-- Google Font -->
 
-<!-- Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
-<!-- AOS -->
+  <!-- Font Awesome -->
 
-<link rel="stylesheet"
-href="https://unpkg.com/aos@next/dist/aos.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-<style>
+  <!-- AOS -->
 
-*{
-scroll-behavior:smooth;
-}
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
-body{
-font-family:'Poppins',sans-serif;
-background:#050505;
-overflow-x:hidden;
-}
+  <style>
+    * {
+      scroll-behavior: smooth;
+    }
 
-.glass{
-background:rgba(255,255,255,0.05);
-backdrop-filter:blur(18px);
-border:1px solid rgba(255,255,255,0.08);
-box-shadow:0 10px 40px rgba(0,0,0,0.45);
-}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #050505;
+      overflow-x: hidden;
+    }
 
-.silver-text{
-background:linear-gradient(
-to right,
-#7d7d7d,
-#ffffff,
-#bdbdbd,
-#f2f2f2
-);
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+    }
 
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-}
+    .silver-text {
+      background: linear-gradient(to right,
+          #7d7d7d,
+          #ffffff,
+          #bdbdbd,
+          #f2f2f2);
 
-.silver-btn{
-background:linear-gradient(
-to right,
-#bcbcbc,
-#ffffff,
-#a8a8a8
-);
-}
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
 
-.card-hover{
-transition:0.5s;
-}
+    .silver-btn {
+      background: linear-gradient(to right,
+          #bcbcbc,
+          #ffffff,
+          #a8a8a8);
+    }
 
-.card-hover:hover{
-transform:translateY(-10px);
-}
+    .card-hover {
+      transition: 0.5s;
+    }
 
-.hero-bg{
-position:absolute;
-width:500px;
-height:500px;
-border-radius:50%;
-filter:blur(120px);
-opacity:0.15;
-}
+    .card-hover:hover {
+      transform: translateY(-10px);
+    }
 
-</style>
+    .hero-bg {
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: 0.15;
+    }
+  </style>
+
+  <meta name="google-site-verification" content="0lTMu0qncvZK7J15qa74X2iX5TFVBz2bBnTeVCKSDG4" />
 
 </head>
 
 <!-- BACK TO TOP -->
 
 <button id="topBtn"
-class="fixed bottom-8 right-8 z-[9999] silver-btn text-black w-14 h-14 rounded-full hidden shadow-2xl">
+  class="fixed bottom-8 right-8 z-[9999] silver-btn text-black w-14 h-14 rounded-full hidden shadow-2xl">
 
-<i class="fas fa-arrow-up"></i>
+  <i class="fas fa-arrow-up"></i>
 </button>
 
 <script>
 
-    window.addEventListener("load", () => {
+  window.addEventListener("load", () => {
 
-  document.getElementById("loader").style.display = "none";
+    document.getElementById("loader").style.display = "none";
 
-});
+  });
 
   const topBtn = document.getElementById("topBtn");
 
   window.onscroll = () => {
 
-    if(window.scrollY > 300){
+    if (window.scrollY > 300) {
       topBtn.style.display = "block";
-    }else{
+    } else {
       topBtn.style.display = "none";
     }
 
@@ -146,8 +134,8 @@ class="fixed bottom-8 right-8 z-[9999] silver-btn text-black w-14 h-14 rounded-f
 
   topBtn.onclick = () => {
     window.scrollTo({
-      top:0,
-      behavior:"smooth"
+      top: 0,
+      behavior: "smooth"
     })
   }
 
@@ -157,8 +145,7 @@ class="fixed bottom-8 right-8 z-[9999] silver-btn text-black w-14 h-14 rounded-f
 
 <!-- LOADER -->
 
-<div id="loader"
-class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
+<div id="loader" class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
   <div class="w-20 h-20 border-4 border-white border-t-transparent rounded-full animate-spin"></div>
 
@@ -173,7 +160,7 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
     <div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-5">
 
       <h1 class="text-1xl font-bold silver-text italic">
-        welcome  To my portfolio
+        welcome To my portfolio
       </h1>
 
       <ul class="hidden md:flex gap-10 text-gray-300">
@@ -226,10 +213,8 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
       <div class="glass p-4 rounded-full w-fit mx-auto mb-10 mt-20">
 
-        <img
-          src="asset/images/en gang.jpg" alt="Bangoup Rufin Président des Étudiants IAI Cameroun"
-          class="w-66 h-44 rounded-full object-cover border-4 border-gray-300"
-        />
+        <img src="asset/images/en gang.jpg" alt="Bangoup Rufin Président des Étudiants IAI Cameroun"
+          class="w-66 h-44 rounded-full object-cover border-4 border-gray-300" />
 
       </div>
 
@@ -250,63 +235,58 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
         <div class="flex justify-center gap-6 -mt-10 flex-wrap">
 
-  <a href="https://wa.me/237651115572"
-    target="_blank"
-    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+          <a href="https://wa.me/237651115572" target="_blank"
+            class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
 
-    <i class="fab fa-whatsapp"></i>
+            <i class="fab fa-whatsapp"></i>
 
-  </a>
+          </a>
 
-  <a href="mailto:rufinbangoup@gmail.com"
-    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+          <a href="mailto:rufinbangoup@gmail.com"
+            class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
 
-    <i class="fas fa-envelope"></i>
+            <i class="fas fa-envelope"></i>
 
-  </a>
+          </a>
 
-  <a href="https://facebook.com/rufin bangoup"
-    target="_blank"
-    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+          <a href="https://facebook.com/rufin bangoup" target="_blank"
+            class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
 
-    <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-facebook-f"></i>
 
-  </a>
+          </a>
 
-  <a href="https://instagram.com/@bangouprufin"
-    target="_blank"
-    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+          <a href="https://instagram.com/@bangouprufin" target="_blank"
+            class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
 
-    <i class="fab fa-instagram"></i>
+            <i class="fab fa-instagram"></i>
 
-  </a>
+          </a>
 
-  <a href="https://linkedin.com/in/rufin bangoup"
-    target="_blank"
-    class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+          <a href="https://linkedin.com/in/rufin bangoup" target="_blank"
+            class="glass w-16 h-16 rounded-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
 
-    <i class="fab fa-linkedin-in"></i>
+            <i class="fab fa-linkedin-in"></i>
 
-  </a>
+          </a>
 
-</div>
-</div>
+        </div>
+      </div>
 
-<div class="mt-4 flex justify-center gap-6 flex-wrap">
+      <div class="mt-4 flex justify-center gap-6 flex-wrap">
 
-    <a href="#projects"
-       class="silver-btn text-black px-10 py-4 rounded-full font-bold hover:scale-105 transition">
-       Voir mes projets
-    </a>
+        <a href="#projects" class="silver-btn text-black px-10 py-4 rounded-full font-bold hover:scale-105 transition">
+          Voir mes projets
+        </a>
 
-    <a href="#contact"
-       class="border border-gray-400 px-10 py-4 rounded-full hover:bg-white hover:text-black transition">
-       Me contacter
-    </a>
-
-</div>
+        <a href="#contact"
+          class="border border-gray-400 px-10 py-4 rounded-full hover:bg-white hover:text-black transition">
+          Me contacter
+        </a>
 
       </div>
+
+    </div>
 
     </div>
 
@@ -407,9 +387,8 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
           <div>
 
-            <img
-              src="asset/images/comite des etudiants.jpg" alt="Bangoup Rufin Président des Étudiants IAI Cameroun">
-              class="rounded-[30px] object-cover h-full"
+            <img src="asset/images/comite des etudiants.jpg" alt="Bangoup Rufin Président des Étudiants IAI Cameroun">
+            class="rounded-[30px] object-cover h-full"
             />
 
           </div>
@@ -482,72 +461,77 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
       <div class="max-w-7xl mx-auto">
 
-  
 
-  <div class="grid md:grid-cols-2 gap-10">
 
-    <!-- CARD -->
-    <div class="glass rounded-[35px] overflow-hidden card-hover">
-      <img src="asset/images/coupe du RR.jpg"  class="w-full h-52 object-cover" alt="Bangoup Rufin Président des Étudiants iai cameroun Coupe du Représentant" />
-      <div class="p-10">
-        <h3 class="text-3xl font-bold mb-6">Coupe du Représentant Résident</h3>
-        <p class="text-gray-400 leading-9">
-          Organisation d'une compétition sportive visant à renforcer
-          la cohésion et l'esprit d'équipe entre les étudiants.
-        </p>
+        <div class="grid md:grid-cols-2 gap-10">
+
+          <!-- CARD -->
+          <div class="glass rounded-[35px] overflow-hidden card-hover">
+            <img src="asset/images/coupe du RR.jpg" class="w-full h-52 object-cover"
+              alt="Bangoup Rufin Président des Étudiants iai cameroun Coupe du Représentant" />
+            <div class="p-10">
+              <h3 class="text-3xl font-bold mb-6">Coupe du Représentant Résident</h3>
+              <p class="text-gray-400 leading-9">
+                Organisation d'une compétition sportive visant à renforcer
+                la cohésion et l'esprit d'équipe entre les étudiants.
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD -->
+          <div class="glass rounded-[35px] overflow-hidden card-hover">
+            <img src="asset/images/JOURNEE DES VOEUX.jpg" class="w-full h-52 object-cover"
+              alt=" bangoup rufin Journée de Vœux" />
+            <div class="p-10">
+              <h3 class="text-3xl font-bold mb-6">Journée de Vœux au Représentant Résident</h3>
+              <p class="text-gray-400 leading-9">
+                Coordination d'une cérémonie officielle de présentation
+                des vœux et valorisation de la communauté estudiantine.
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD -->
+          <div class="glass rounded-[35px] overflow-hidden card-hover">
+            <img src="asset/images/SOIREEE DE PARRAINAGE.jpg" class="w-full h-52 object-cover"
+              alt="Soirée de Parrainage" />
+            <div class="p-10">
+              <h3 class="text-3xl font-bold mb-6">Soirée de Parrainage</h3>
+              <p class="text-gray-400 leading-9">
+                Activité d'intégration et d'accompagnement des nouveaux étudiants
+                au sein du campus.
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD -->
+          <div class="glass rounded-[35px] overflow-hidden card-hover">
+            <img src="asset/images/MISS ET MISTER.jpg" class="w-full h-52 object-cover"
+              alt="Bangoup Rufin Président des Étudiants IAI Cameroun Miss & Mister IAI" />
+            <div class="p-10">
+              <h3 class="text-3xl font-bold mb-6">Élection Miss & Mister IAI</h3>
+              <p class="text-gray-400 leading-9">
+                Événement de valorisation de l'élégance,
+                du leadership et des talents étudiants.
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD -->
+          <div class="glass rounded-[35px] overflow-hidden card-hover md:col-span-2">
+            <img src="asset/images/JOURNEE CULTUREL.jpg" class="w-full h-64 object-cover"
+              alt="Bangoup Rufin Président des Étudiants IAI Cameroun Journée Culturelle" />
+            <div class="p-10">
+              <h3 class="text-3xl font-bold mb-6">Journée Culturelle</h3>
+              <p class="text-gray-400 leading-9">
+                Promotion de la diversité culturelle et du vivre-ensemble
+                à travers des activités artistiques, traditionnelles et éducatives.
+              </p>
+            </div>
+          </div>
+
+        </div>
       </div>
-    </div>
-
-    <!-- CARD -->
-    <div class="glass rounded-[35px] overflow-hidden card-hover">
-      <img src="asset/images/JOURNEE DES VOEUX.jpg" class="w-full h-52 object-cover" alt=" bangoup rufin Journée de Vœux" />
-      <div class="p-10">
-        <h3 class="text-3xl font-bold mb-6">Journée de Vœux au Représentant Résident</h3>
-        <p class="text-gray-400 leading-9">
-          Coordination d'une cérémonie officielle de présentation
-          des vœux et valorisation de la communauté estudiantine.
-        </p>
-      </div>
-    </div>
-
-    <!-- CARD -->
-    <div class="glass rounded-[35px] overflow-hidden card-hover">
-      <img src="asset/images/SOIREEE DE PARRAINAGE.jpg" class="w-full h-52 object-cover" alt="Soirée de Parrainage" />
-      <div class="p-10">
-        <h3 class="text-3xl font-bold mb-6">Soirée de Parrainage</h3>
-        <p class="text-gray-400 leading-9">
-          Activité d'intégration et d'accompagnement des nouveaux étudiants
-          au sein du campus.
-        </p>
-      </div>
-    </div>
-
-    <!-- CARD -->
-    <div class="glass rounded-[35px] overflow-hidden card-hover">
-      <img src="asset/images/MISS ET MISTER.jpg" class="w-full h-52 object-cover" alt="Bangoup Rufin Président des Étudiants IAI Cameroun Miss & Mister IAI" />
-      <div class="p-10">
-        <h3 class="text-3xl font-bold mb-6">Élection Miss & Mister IAI</h3>
-        <p class="text-gray-400 leading-9">
-          Événement de valorisation de l'élégance,
-          du leadership et des talents étudiants.
-        </p>
-      </div>
-    </div>
-
-    <!-- CARD -->
-    <div class="glass rounded-[35px] overflow-hidden card-hover md:col-span-2">
-      <img src="asset/images/JOURNEE CULTUREL.jpg" class="w-full h-64 object-cover" alt="Bangoup Rufin Président des Étudiants IAI Cameroun Journée Culturelle" />
-      <div class="p-10">
-        <h3 class="text-3xl font-bold mb-6">Journée Culturelle</h3>
-        <p class="text-gray-400 leading-9">
-          Promotion de la diversité culturelle et du vivre-ensemble
-          à travers des activités artistiques, traditionnelles et éducatives.
-        </p>
-      </div>
-    </div>
-
-  </div>
-</div>
 
   </section>
 
@@ -569,16 +553,13 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
         <div class="glass rounded-[35px] overflow-hidden card-hover">
 
-          <img
-            src="asset/images/tchokoss.jpg" alt="Bangoup Rufin conference"
-            class="w-full h-64 object-cover"
-          />
+          <img src="asset/images/tchokoss.jpg" alt="Bangoup Rufin conference" class="w-full h-64 object-cover" />
 
           <div class="p-8">
 
             <h3 class="text-3xl font-bold mb-4">
 
-             creation de Portfolio 
+              creation de Portfolio
 
             </h3>
 
@@ -596,10 +577,8 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
         <div class="glass rounded-[35px] overflow-hidden card-hover">
 
-          <img
-            src="asset/images/interview.jpg" alt="Bangoup Rufin Président des Étudiants IAI Cameroun"
-            class="w-full h-64 object-cover"
-          />
+          <img src="asset/images/interview.jpg" alt="Bangoup Rufin Président des Étudiants IAI Cameroun"
+            class="w-full h-64 object-cover" />
 
           <div class="p-8">
 
@@ -623,10 +602,8 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
         <div class="glass rounded-[35px] overflow-hidden card-hover">
 
-          <img
-            src="asset/images/president.jpg" alt="Président des Étudiants IAI Cameroun"
-            class="w-full h-64 object-cover"
-          />
+          <img src="asset/images/president.jpg" alt="Président des Étudiants IAI Cameroun"
+            class="w-full h-64 object-cover" />
 
           <div class="p-8">
 
@@ -654,357 +631,341 @@ class="fixed inset-0 bg-black flex items-center justify-center z-[9999]">
 
   <!-- CV SECTION -->
 
-<section id="cv" class="py-28 px-8 bg-[#0d0d0d]">
+  <section id="cv" class="py-28 px-8 bg-[#0d0d0d]">
 
-  <div class="max-w-7xl mx-auto">
+    <div class="max-w-7xl mx-auto">
 
-    <h2 class="text-5xl font-bold text-center silver-text mb-20">
+      <h2 class="text-5xl font-bold text-center silver-text mb-20">
 
-      Mon CV
+        Mon CV
 
-    </h2>
+      </h2>
 
-    <div class="grid md:grid-cols-2 gap-10">
+      <div class="grid md:grid-cols-2 gap-10">
 
-      <!-- EXPERIENCE -->
+        <!-- EXPERIENCE -->
 
-      <div class="glass rounded-[35px] p-10 card-hover">
+        <div class="glass rounded-[35px] p-10 card-hover">
 
-        <h3 class="text-4xl font-bold mb-10 silver-text">
+          <h3 class="text-4xl font-bold mb-10 silver-text">
 
-          Expérience
+            Expérience
 
-        </h3>
+          </h3>
 
-        <div class="space-y-10">
+          <div class="space-y-10">
 
-          <div>
+            <div>
 
-            <h4 class="text-2xl font-semibold text-white">
+              <h4 class="text-2xl font-semibold text-white">
 
-              Président des Étudiants — IAI Cameroun
+                Président des Étudiants — IAI Cameroun
 
-            </h4>
+              </h4>
 
-            <p class="text-gray-400 mt-3 leading-8">
+              <p class="text-gray-400 mt-3 leading-8">
 
-              Coordination des activités étudiantes, organisation
-              d’événements et représentation officielle des étudiants.
+                Coordination des activités étudiantes, organisation
+                d’événements et représentation officielle des étudiants.
 
-            </p>
+              </p>
 
-          </div>
+            </div>
 
-          <div>
+            <div>
 
-            <h4 class="text-2xl font-semibold text-white">
+              <h4 class="text-2xl font-semibold text-white">
 
-              Développeur Web
+                Développeur Web
 
-            </h4>
+              </h4>
 
-            <p class="text-gray-400 mt-3 leading-8">
+              <p class="text-gray-400 mt-3 leading-8">
 
-              Création de portfolios modernes, interfaces responsive
-              et projets digitaux innovants.
+                Création de portfolios modernes, interfaces responsive
+                et projets digitaux innovants.
 
-            </p>
+              </p>
 
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- EDUCATION -->
-
-      <div class="glass rounded-[35px] p-10 card-hover">
-
-        <h3 class="text-4xl font-bold mb-10 silver-text">
-
-          Formation
-
-        </h3>
-
-        <div class="space-y-10">
-
-          <div>
-
-            <h4 class="text-2xl font-semibold text-white">
-
-              Électronique Analogique
-
-            </h4>
-
-            <p class="text-gray-400 mt-3 leading-8">
-
-              Étudiant niveau 3 spécialisé en électronique et technologies.
-
-            </p>
-
-          </div>
-
-          <div>
-
-            <h4 class="text-2xl font-semibold text-white">
-
-              Développement Web
-
-            </h4>
-
-            <p class="text-gray-400 mt-3 leading-8">
-
-              HTML • CSS • JavaScript • Tailwind CSS • UI Design
-
-            </p>
+            </div>
 
           </div>
 
         </div>
 
+        <!-- EDUCATION -->
+
+        <div class="glass rounded-[35px] p-10 card-hover">
+
+          <h3 class="text-4xl font-bold mb-10 silver-text">
+
+            Formation
+
+          </h3>
+
+          <div class="space-y-10">
+
+            <div>
+
+              <h4 class="text-2xl font-semibold text-white">
+
+                Électronique Analogique
+
+              </h4>
+
+              <p class="text-gray-400 mt-3 leading-8">
+
+                Étudiant niveau 3 spécialisé en électronique et technologies.
+
+              </p>
+
+            </div>
+
+            <div>
+
+              <h4 class="text-2xl font-semibold text-white">
+
+                Développement Web
+
+              </h4>
+
+              <p class="text-gray-400 mt-3 leading-8">
+
+                HTML • CSS • JavaScript • Tailwind CSS • UI Design
+
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
 
-    </div>
+      <!-- SKILLS -->
 
-    <!-- SKILLS -->
+      <div class="glass rounded-[35px] p-12 mt-14" data-aos="fade-up">
 
-    <div class="glass rounded-[35px] p-12 mt-14" data-aos="fade-up">
+        <h3 class="text-4xl font-bold text-center silver-text mb-14">
 
-      <h3 class="text-4xl font-bold text-center silver-text mb-14">
+          Compétences
 
-        Compétences
-
-      </h3>
-
-      <div class="grid md:grid-cols-4 gap-8 text-center" data-aos="fade-up">
-
-        <div class="glass rounded-3xl p-6" data-aos="fade-up">
-
-          <h4 class="text-2xl font-bold text-white">
-            Leadership
-          </h4>
-
-        </div>
-
-        <div class="glass rounded-3xl p-6" data-aos="fade-up">
-
-          <h4 class="text-2xl font-bold text-white">
-            Web Design
-          </h4>
-
-        </div>
-
-        <div class="glass rounded-3xl p-6" data-aos="fade-up">
-
-          <h4 class="text-2xl font-bold text-white">
-            Communication
-          </h4>
-
-        </div>
-
-        <div class="glass rounded-3xl p-6" data-aos="fade-up">
-
-          <h4 class="text-2xl font-bold text-white">
-            Gestion de projet
-          </h4>
-
-        </div>
-
-      </div>
-
-    </div>
-
-    <!-- DOWNLOAD CV -->
-
-    <div class="text-center mt-14">
-
-     <a href="asset/images/cv bangoup.jpg" download
-  class="silver-btn text-black px-12 py-5 rounded-full font-bold text-lg hover:scale-105 transition">
-  
-  Télécharger mon CV
-
-</a>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- REALISATIONS -->
-
-<section class="py-28 px-8 bg-[#0b0b0b]">
-
-  <div class="max-w-7xl mx-auto">
-
-    <h2 class="text-5xl font-bold text-center silver-text mb-20">
-
-      Réalisations
-
-    </h2>
-
-    <div class="grid md:grid-cols-3 gap-10">
-
-      <div class="glass rounded-[35px] p-10 card-hover">
-
-        <h3 class="text-3xl font-bold mb-5">
-          Leadership étudiant
         </h3>
 
-        <p class="text-gray-400 leading-9">
-          Coordination des activités et représentation des étudiants de l’IAI Cameroun.
-        </p>
+        <div class="grid md:grid-cols-4 gap-8 text-center" data-aos="fade-up">
+
+          <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+            <h4 class="text-2xl font-bold text-white">
+              Leadership
+            </h4>
+
+          </div>
+
+          <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+            <h4 class="text-2xl font-bold text-white">
+              Web Design
+            </h4>
+
+          </div>
+
+          <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+            <h4 class="text-2xl font-bold text-white">
+              Communication
+            </h4>
+
+          </div>
+
+          <div class="glass rounded-3xl p-6" data-aos="fade-up">
+
+            <h4 class="text-2xl font-bold text-white">
+              Gestion de projet
+            </h4>
+
+          </div>
+
+        </div>
 
       </div>
 
-      <div class="glass rounded-[35px] p-10 card-hover">
+      <!-- DOWNLOAD CV -->
 
-        <h3 class="text-3xl font-bold mb-5">
-          Organisation événementielle
-        </h3>
+      <div class="text-center mt-14">
 
-        <p class="text-gray-400 leading-9">
-          Mise en place d’événements culturels, sportifs et académiques.
-        </p>
+        <a href="asset/images/cv bangoup.jpg" download
+          class="silver-btn text-black px-12 py-5 rounded-full font-bold text-lg hover:scale-105 transition">
 
-      </div>
+          Télécharger mon CV
 
-      <div class="glass rounded-[35px] p-10 card-hover">
-
-        <h3 class="text-3xl font-bold mb-5">
-          Développement web
-        </h3>
-
-        <p class="text-gray-400 leading-9">
-          Création de portfolios modernes et projets digitaux innovants.
-        </p>
+        </a>
 
       </div>
 
     </div>
 
-  </div>
+  </section>
 
-</section>
+  <!-- REALISATIONS -->
 
-<!-- GALERIE -->
+  <section class="py-28 px-8 bg-[#0b0b0b]">
 
-<section class="py-28 px-8">
+    <div class="max-w-7xl mx-auto">
 
-  <div class="max-w-7xl mx-auto">
+      <h2 class="text-5xl font-bold text-center silver-text mb-20">
 
-    <h2 class="text-5xl font-bold text-center silver-text mb-20">
+        Réalisations
 
-      Galerie
+      </h2>
 
-    </h2>
+      <div class="grid md:grid-cols-3 gap-10">
 
-    <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass rounded-[35px] p-10 card-hover">
 
-      <img src="asset/images/dr claudel.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+          <h3 class="text-3xl font-bold mb-5">
+            Leadership étudiant
+          </h3>
 
-      <img src="asset/images/salutation RR.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+          <p class="text-gray-400 leading-9">
+            Coordination des activités et représentation des étudiants de l’IAI Cameroun.
+          </p>
 
-      <img src="asset/images/journee cult RR.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+        </div>
 
-      <img src="asset/images/CATHY.MEUBA.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+        <div class="glass rounded-[35px] p-10 card-hover">
 
-      <img src="asset/images/paee Arrivee.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+          <h3 class="text-3xl font-bold mb-5">
+            Organisation événementielle
+          </h3>
 
-      <img src="asset/images/RR de la cemac.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
-      <img src="asset/images/en gang.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
-      <img src="asset/images/philippe SIMO.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
-      <img src="asset/images/PArrr.jpg" alt="Bangoup Rufin"
-        class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition"/>
+          <p class="text-gray-400 leading-9">
+            Mise en place d’événements culturels, sportifs et académiques.
+          </p>
+
+        </div>
+
+        <div class="glass rounded-[35px] p-10 card-hover">
+
+          <h3 class="text-3xl font-bold mb-5">
+            Développement web
+          </h3>
+
+          <p class="text-gray-400 leading-9">
+            Création de portfolios modernes et projets digitaux innovants.
+          </p>
+
+        </div>
+
+      </div>
 
     </div>
 
-  </div>
+  </section>
 
-</section>
+  <!-- GALERIE -->
 
-<!-- INSCRIPTION -->
+  <section class="py-28 px-8">
 
-<section class="py-28 px-8 bg-[#0b0b0b]">
+    <div class="max-w-7xl mx-auto">
 
-  <div class="max-w-4xl mx-auto glass rounded-[40px] p-12">
+      <h2 class="text-5xl font-bold text-center silver-text mb-20">
 
-    <h2 class="text-5xl font-bold text-center silver-text mb-14">
+        Galerie
 
-      Inscription
+      </h2>
 
-    </h2>
+      <div class="grid md:grid-cols-3 gap-8">
 
-    <form
-    action="https://formsubmit.co/rufinbangoup@gmail.com"
-    method="POST"
-    class="space-y-8">
+        <img src="asset/images/dr claudel.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
 
-      <input
-      type="text"
-      name="nom"
-      placeholder="Nom complet"
-      class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+        <img src="asset/images/salutation RR.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
 
-      <input
-      type="email"
-      name="email"
-      placeholder="Adresse email"
-      class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+        <img src="asset/images/journee cult RR.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
 
-      <input
-      type="tel"
-      name="telephone"
-      placeholder="Numéro WhatsApp"
-      class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+        <img src="asset/images/CATHY.MEUBA.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
 
-      <select name="activite"
-      class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+        <img src="asset/images/paee Arrivee.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
 
-        <option>
-          Choisir une activité
-        </option>
+        <img src="asset/images/RR de la cemac.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
+        <img src="asset/images/en gang.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
+        <img src="asset/images/philippe SIMO.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
+        <img src="asset/images/PArrr.jpg" alt="Bangoup Rufin"
+          class="rounded-[30px] h-80 w-full object-cover hover:scale-105 transition" />
 
-        <option>
-          Miss & Mister IAI
-        </option>
+      </div>
 
-        <option>
-          Journée culturelle
-        </option>
+    </div>
 
-        <option>
-          Coupe du représentant résident
-        </option>
+  </section>
 
-      </select>
+  <!-- INSCRIPTION -->
 
-      <input
-type="hidden"
-name="_next"
-value="https://bangoup-rufin.netlify.app">
+  <section class="py-28 px-8 bg-[#0b0b0b]">
 
-      <button
-      type="submit"
-      class="silver-btn text-black font-bold w-full py-5 rounded-2xl hover:scale-[1.02] transition">
+    <div class="max-w-4xl mx-auto glass rounded-[40px] p-12">
 
-        Soumettre
+      <h2 class="text-5xl font-bold text-center silver-text mb-14">
 
-      </button>
+        Inscription
 
-    </form>
+      </h2>
 
-  </div>
+      <form action="https://formsubmit.co/rufinbangoup@gmail.com" method="POST" class="space-y-8">
 
-</section>
+        <input type="text" name="nom" placeholder="Nom complet"
+          class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+
+        <input type="email" name="email" placeholder="Adresse email"
+          class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+
+        <input type="tel" name="telephone" placeholder="Numéro WhatsApp"
+          class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+
+        <select name="activite"
+          class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
+
+          <option>
+            Choisir une activité
+          </option>
+
+          <option>
+            Miss & Mister IAI
+          </option>
+
+          <option>
+            Journée culturelle
+          </option>
+
+          <option>
+            Coupe du représentant résident
+          </option>
+
+        </select>
+
+        <input type="hidden" name="_next" value="https://bangoup-rufin.netlify.app">
+
+        <button type="submit"
+          class="silver-btn text-black font-bold w-full py-5 rounded-2xl hover:scale-[1.02] transition">
+
+          Soumettre
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
 
   <!-- CONTACT -->
 
@@ -1020,28 +981,19 @@ value="https://bangoup-rufin.netlify.app">
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-        <input
-          type="text"
-          placeholder="Votre nom"
-          class="bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none"
-        />
+        <input type="text" placeholder="Votre nom"
+          class="bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none" />
 
-        <input
-          type="email"
-          placeholder="Votre email"
-          class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg"
-        />
+        <input type="email" placeholder="Votre email"
+          class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg" />
 
       </div>
 
-      <textarea
-        placeholder="Votre message"
-        rows="6"
+      <textarea placeholder="Votre message" rows="6"
         class="w-full bg-black/30 border border-gray-700 p-5 rounded-2xl outline-none text-white text-lg">
       </textarea>
 
-      <button
-        class="silver-btn mt-8 text-black font-bold w-full py-5 rounded-2xl hover:scale-[1.02] transition">
+      <button class="silver-btn mt-8 text-black font-bold w-full py-5 rounded-2xl hover:scale-[1.02] transition">
 
         Envoyer le message
 
@@ -1061,14 +1013,15 @@ value="https://bangoup-rufin.netlify.app">
 
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 
-<script>
-  AOS.init({
-    duration:1200,
-    disable: function() {
-      return window.innerWidth < 768;
-    }
-  });
-</script>
+  <script>
+    AOS.init({
+      duration: 1200,
+      disable: function () {
+        return window.innerWidth < 768;
+      }
+    });
+  </script>
 
 </body>
+
 </html>
